@@ -2,8 +2,7 @@
 
 The Data Tables component currently supports creating checkboxes for rows for developers. This is being deprecated. There are numerous issues with the implementation and adding in support to handle these problems will only add a good portion of complexity to a component that is otherwise very simple. If you are currently using `mdl-data-table--selectable` then this will affect you. The recommended alternative is for developers to create the checkboxes on their own.
 
-| Current | Future |
-|---------|```html
+```html
 &lt;table class="mdl-data-table mdl-js-data-table mdl-data-table--selectable mdl-shadow--2dp">
   &lt;thead>
     &lt;tr>
@@ -30,4 +29,4 @@ The Data Tables component currently supports creating checkboxes for rows for de
     &lt;/tr>
   &lt;/tbody>
 &lt;/table>
-```| Future code |
+```
