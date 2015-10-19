@@ -83,3 +83,8 @@ The Data Tables component currently supports creating checkboxes for rows for de
   </tbody>
 </table>
 ```
+
+### Considerations
+
+* Developers are responsible for handling the header checkbox selecting child nodes. For example: `example code`.
+* You now have direct control over any names, values, and other attributes for the checkboxes.
