@@ -36,13 +36,12 @@ The Data Tables component currently supports creating checkboxes for rows for de
 ### Future code
 
 ```html
-<table class="mdl-data-table mdl-js-data-table mdl-data-table--selectable mdl-shadow--2dp">
+<table class="mdl-data-table mdl-js-data-table mdl-shadow--2dp">
   <thead>
     <tr>
       <th>
           <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect mdl-data-table__select" for="table-header">
             <input type="checkbox" id="table-header" class="mdl-checkbox__input" />
-            <span class="mdl-checkbox__label">Checkbox</span>
           </label>
       </th>
       <th class="mdl-data-table__cell--non-numeric">Material</th>
@@ -55,7 +54,6 @@ The Data Tables component currently supports creating checkboxes for rows for de
        <td>
           <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect mdl-data-table__select" for="row[1]">
             <input type="checkbox" id="row[1]" class="mdl-checkbox__input" />
-            <span class="mdl-checkbox__label">Checkbox</span>
           </label>
       </td>
       <td class="mdl-data-table__cell--non-numeric">Acrylic (Transparent)</td>
@@ -66,7 +64,6 @@ The Data Tables component currently supports creating checkboxes for rows for de
        <td>
           <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect mdl-data-table__select" for="row[2]">
             <input type="checkbox" id="row[2]" class="mdl-checkbox__input" />
-            <span class="mdl-checkbox__label">Checkbox</span>
           </label>
       </td>
       <td class="mdl-data-table__cell--non-numeric">Plywood (Birch)</td>
@@ -77,7 +74,6 @@ The Data Tables component currently supports creating checkboxes for rows for de
       <td>
           <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect mdl-data-table__select" for="row[3]">
             <input type="checkbox" id="row[3]" class="mdl-checkbox__input" />
-            <span class="mdl-checkbox__label">Checkbox</span>
           </label>
       </td>
       <td class="mdl-data-table__cell--non-numeric">Laminate (Gold on Blue)</td>
