@@ -92,8 +92,24 @@ The Data Tables component currently supports creating checkboxes for rows for de
 
 #### Considerations
 
-* Developers are responsible for handling the header checkbox selecting child nodes. For example: ```javascript
-var table = document.querySelector('table');
-```.
+* Developers are responsible for handling the header checkbox selecting child nodes. See the code sample following this list for how this can be handled.
 * You now have direct control over any names, values, and other attributes for the checkboxes.
 * The `mdl-js-data-table` class is no longer required to trigger the component's JavaScript. The script provided was only to setup the selection checkboxes for you, since this is deprecated initializing the component is not useful.
+
+```javascript
+var table = document.querySelector('table');
+var headerCheckbox = table.querySelector('thead .mdl-data-table__select input');
+var boxes = table.querySelectorAll('tbody .mdl-data-table__select');
+var headerCheckHandler = function(event) {
+  if (event.target.checked) {
+    for (var i = 0, length = boxes.length; i < length; i++) {
+      boxes[i].MaterialCheckbox.check();
+    }
+  } else {
+    for (var i = 0, length = boxes.length; i < length; i++) {
+      boxes[i].MaterialCheckbox.uncheck();
+    }
+  }
+};
+headerCheckbox.addEventListener('change', headerCheckHandler);
+```
