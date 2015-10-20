@@ -8,6 +8,8 @@ Each component affected by a deprecation will have its own section. Within these
 
 The Data Tables component currently supports creating checkboxes for rows for developers. This is being deprecated. There are numerous issues with the implementation and adding in support to handle these problems will only add a good portion of complexity to a component that is otherwise very simple. If you are currently using `mdl-data-table--selectable` then this will affect you. The recommended alternative is for developers to create the checkboxes on their own.
 
+You may view a functioning example of the new data table method on [codepen](https://codepen.io/Garbee/pen/wKpgNb).
+
 #### Deprecated Code
 
 ```html
