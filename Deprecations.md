@@ -1,10 +1,14 @@
 In the next major release of MDL, there will be some breaking changes. These are some we know will happen. Usage of the methods listed here are discouraged and only bug-fixing updates to them should be expected in the current life-cycle.
 
-## Data Tables automatic selectors
+Each component affected by a deprecation will have its own section. Within these sections, each deprecation will be explained, have the deprecated (current) code provided, and show the alternative code that currently works in its place. We may provide any considerations developers should know about as well if necessary. 
+
+## Data Tables
+
+### Automatic Selection Checkboxes
 
 The Data Tables component currently supports creating checkboxes for rows for developers. This is being deprecated. There are numerous issues with the implementation and adding in support to handle these problems will only add a good portion of complexity to a component that is otherwise very simple. If you are currently using `mdl-data-table--selectable` then this will affect you. The recommended alternative is for developers to create the checkboxes on their own.
 
-### Current code
+#### Deprecated Code
 
 ```html
 <table class="mdl-data-table mdl-js-data-table mdl-data-table--selectable mdl-shadow--2dp">
@@ -35,10 +39,10 @@ The Data Tables component currently supports creating checkboxes for rows for de
 </table>
 ```
 
-### Future code
+#### Current Code
 
 ```html
-<table class="mdl-data-table mdl-js-data-table mdl-shadow--2dp">
+<table class="mdl-data-table mdl-shadow--2dp">
   <thead>
     <tr>
       <th>
@@ -86,7 +90,10 @@ The Data Tables component currently supports creating checkboxes for rows for de
 </table>
 ```
 
-### Considerations
+#### Considerations
 
-* Developers are responsible for handling the header checkbox selecting child nodes. For example: `example code`.
+* Developers are responsible for handling the header checkbox selecting child nodes. For example: ```javascript
+var table = document.querySelector('table');
+```.
 * You now have direct control over any names, values, and other attributes for the checkboxes.
+* The `mdl-js-data-table` class is no longer required to trigger the component's JavaScript. The script provided was only to setup the selection checkboxes for you, since this is deprecated initializing the component is not useful.
