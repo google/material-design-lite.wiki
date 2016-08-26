@@ -106,10 +106,12 @@ var headerCheckHandler = function(event) {
   if (event.target.checked) {
     for (var i = 0, length = boxes.length; i < length; i++) {
       boxes[i].MaterialCheckbox.check();
+      boxes[i].MaterialCheckbox.updateClasses();
     }
   } else {
     for (var i = 0, length = boxes.length; i < length; i++) {
       boxes[i].MaterialCheckbox.uncheck();
+      boxes[i].MaterialCheckbox.updateClasses();
     }
   }
 };
