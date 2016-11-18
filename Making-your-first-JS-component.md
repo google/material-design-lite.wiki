@@ -42,15 +42,6 @@ Dropdown.prototype.CssClasses_ = {
 };
 ```
 
-Since this component adds an event listener to the element the `mdlDowngrade_` method should be implemented to clean up the component if it needs to be removed.
-
-```js
-Dropdown.prototype.mdlDowngrade_ = function() {
-  'use strict';
-  this.element_.removeEventListener('click', this.boundClickHandler);
-};
-```
-
 Finally, just register the component with the componentHandler provided by MDL.
 
 ```js
